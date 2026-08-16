@@ -7,38 +7,53 @@ import student3 from "./assets/student3.jpg";
 
 function App() {
   return (
-    <div className="min-h-screen bg-gray-100 p-10">
-      <h1 className="text-4xl font-bold text-center text-blue-600 mb-10">
-        Student Details
-      </h1>
+    <div className="min-h-screen bg-gradient-to-br from-orange-100
+                    via-pink-100 to-purple-200 py-12 px-6">
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      {/* Heading */}
+      <div className="text-center mb-12">
+
+        <span className="inline-block px-5 py-2 rounded-full
+                         bg-white shadow-md text-pink-500
+                         font-semibold text-sm mb-4">
+          🎓 BCA STUDENTS
+        </span>
+
+        <h1 className="text-4xl md:text-5xl font-extrabold text-gray-800">
+          Student <span className="text-pink-500">Profiles</span>
+        </h1>
+      </div>
+
+      {/* Cards */}
+      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2
+                      lg:grid-cols-3 gap-8">
 
         <Student
-          name="Rahul Kumar"
+          image={student1}
+          name="Dhaval Bhalodiya"
           rollNo="101"
           course="BCA"
-          marks="85%"
-          image={student1}
+          marks="92"
         />
 
         <Student
-          name="Priya Singh"
+          image={student2}
+          name="Misha Patel"
           rollNo="102"
           course="BCA"
-          marks="92%"
-          image={student2}
+          marks="86"
         />
 
         <Student
-          name="Amit Sharma"
+          image={student3}
+          name="Jay Shah"
           rollNo="103"
           course="BCA"
-          marks="78%"
-          image={student3}
+          marks="95"
         />
 
       </div>
+
     </div>
   );
 }
